@@ -1,0 +1,13 @@
+{
+  "name": "国際唎酒師 学習アプリ",
+  "short_name": "唎酒師",
+  "description": "国際唎酒師試験対策 ビジュアル学習テキスト＆模擬試験",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f6f3",
+  "theme_color": "#c2185b",
+  "icons": [
+    { "src": "/icon-192.svg", "sizes": "192x192", "type": "image/svg+xml" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
